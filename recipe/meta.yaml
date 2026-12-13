@@ -3,7 +3,7 @@
 
 package:
   name: r-pdc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6cfb8a3f2aeb6f07b0498f66141089e1fbb54ebd5b3a0fd2a119031fd5b10314
 
 build:
-  number: 6
+  number: 7
   rpaths:
     - lib/R/lib/
     - lib/
